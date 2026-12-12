@@ -1,0 +1,7 @@
+interface:
+  display_name: "Simple Security Scanner"
+  short_description: "Review repository security and prioritize remediation"
+  default_prompt: "Use $simple-security-scanner to review this repository and generate a security report."
+
+policy:
+  allow_implicit_invocation: false
